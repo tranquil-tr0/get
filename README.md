@@ -1,4 +1,4 @@
-# Get
+# Get (overhaul in progress... coming soon!)
 
 A tool to install and manage packages from GitHub releases, helping you avoid outdated or unused packages cluttering your system.
 
